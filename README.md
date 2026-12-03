@@ -1,6 +1,14 @@
-# Awesome-Time-Series-Data-Analytics
+# 📈 Awesome-Time-Series-Data-Analytics
 
-## Top Time-Series Data Analytics Tools Ecosystem
+![Awesome Time-Series Data Analytics](assets/banner.svg)
+
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+## 🚀 Top Time-Series Data Analytics Tools Ecosystem
 
 
 
@@ -40,61 +48,23 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Time-Series Database (TSDB) market is valued at approximately **$1.5 billion to $2.1 billion** in 2025–2026 (growing at 15%–28% CAGR), while the broader real-time and time-series analytics market spans **$12 billion to $13.7 billion**. The sector is **moderately fragmented** at the application and database layer—driven by specialized open-source and independent vendors—though it faces growing consolidation pressure from cloud hyperscalers and full-stack observability platforms bundling time-series capabilities.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry (Time-Series Analysis & Quiver)](https://palantir.com)**  
-
-  Enterprise operational analytics platform integrating high-frequency sensor and event time series directly with semantic Ontology objects for root-cause and fleet analysis.
-
-
-
-- **[Timescale Cloud (TigerData)](https://tigerdata.com)**  
-
-  Managed PostgreSQL time-series and real-time analytics cloud offering continuous aggregates, hyperfunctions, statistical windowing, and tiered storage.
-
-
-
-- **[InfluxDB Cloud (InfluxData)](https://influxdata.com)**  
-
-  Serverless and dedicated cloud time-series analytics platform powered by Apache Arrow and DataFusion for real-time SQL querying of metrics and events.
-
-
-
-- **[QuestDB Cloud](https://questdb.com)**  
-
-  Managed high-throughput time-series database and analytics service featuring `ASOF JOIN`, `SAMPLE BY` downsampling, and sub-millisecond SQL queries for tick data.
-
-
-
-- **[ClickHouse Cloud](https://clickhouse.com)**  
-
-  Serverless columnar OLAP and time-series analytics platform delivering real-time aggregations, funnel/window analysis, and high compression at petabyte scale.
-
-
-
-- **[Anodot](https://anodot.com)**  
-
-  AI-powered autonomous business monitoring and time-series anomaly detection platform for real-time revenue, cost, and telemetry alerting.
-
-
-
-- **[Nixtla (TimeGPT & Nixtla Cloud)](https://nixtla.io)**  
-
-  Time-series AI platform offering TimeGPT foundation forecasting models and cloud-scale anomaly detection APIs alongside its open-source ecosystem.
-
-
-
-- **[Datadog](https://datadoghq.com)**  
-
-  Cloud observability and real-time time-series analytics platform featuring anomaly/outlier detection, forecasting monitors, and correlated metrics/traces/logs.
-
-
-
-- **[Splunk Observability & Analytics](https://splunk.com)**  
-
-  Enterprise operational intelligence and time-series analytics platform supporting streaming metric correlation, predictive alerting, and SPL queries.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| --- | --- | --- | --- | --- |
+| **[Palantir Foundry (Time-Series Analysis & Quiver)](https://palantir.com)** | Enterprise operational analytics platform integrating high-frequency sensor and event time series directly with semantic Ontology objects for root-cause and fleet analysis. | **$250,000–$500,000/year** for narrow commercial single-use-case deployments (multi-year enterprise subscriptions). | **Free Developer Tier (Palantir for Builders):** Forever-free learning/prototyping tier with hard compute and storage capacity caps; no production SLAs. | **~$370B–$440B** market cap (~$7.3B TTM revenue) |
+| **[Datadog](https://datadoghq.com)** | Cloud observability and real-time time-series analytics platform featuring anomaly/outlier detection, forecasting monitors, and correlated metrics/traces/logs. | **$15/host/month** (Infrastructure Pro, billed annually); APM Pro starts at **$31–$40+/host/month**; Logs start at **$0.10/GB** ingested. | **Free Infrastructure Tier:** Forever-free for up to **5 hosts** and **1-day** metric retention. **Free Trial:** **14-day** full-platform trial. | **~$55B–$64B** market cap (~$4.28B TTM revenue) |
+| **[Splunk Observability & Analytics](https://splunk.com)** | Enterprise operational intelligence and time-series analytics platform supporting streaming metric correlation, predictive alerting, and SPL queries. | **$15/host/month** (Infrastructure Bundle, billed annually); App & Infra Bundle **$60/host/month**; End-to-End **$75/host/month**. | **Free Edition:** Forever-free for up to **15 hosts** with basic agent observability, latency/error tracing, and infrastructure monitoring. | **$28B** acquisition valuation by Cisco (~$4.0B–$4.2B pre-acquisition revenue) |
+| **[ClickHouse Cloud](https://clickhouse.com)** | Serverless columnar OLAP and time-series analytics platform delivering real-time aggregations, funnel/window analysis, and high compression at petabyte scale. | **Basic Plan:** Starts at **$0.218/compute unit/hour** + **$25.30/TB/month** storage (entry workloads typically **$185+/month**). | **Free Trial Only:** **$300 in free credits** valid for **30 days** across tiers (no permanent free SaaS tier). | **$15B** valuation (~$350M+ ARR) |
+| **[InfluxDB Cloud (InfluxData)](https://influxdata.com)** | Serverless and dedicated cloud time-series analytics platform powered by Apache Arrow and DataFusion for real-time SQL querying of metrics and events. | **$0/month** base fee; usage-based at **~$0.0025/MB** written, **~$0.012/100** queries, and **~$0.002/GB-hour** storage. | **Free Plan:** Forever-free up to **5 MB/5 min** writes, **300 MB/5 min** queries, **30-day** retention, **10,000** series, and **2** alert checks. | **~$1B** valuation (~$30M–$75M est. annual revenue) |
+| **[Timescale Cloud (TigerData)](https://tigerdata.com)** | Managed PostgreSQL time-series and real-time analytics cloud offering continuous aggregates, hyperfunctions, statistical windowing, and tiered storage. | **Performance Plan:** Starts at **$30/month** per compute (up to 4 services, 8 CPU, 32 GB RAM, 16 TB storage); Scale starts at **$36/month**. | **Free Trial Only:** **30-day** free trial (with up to **$1,000 in trial credits** via marketplace/promos; no permanent free SaaS tier). | **~$750M–$1B** valuation (private revenue) |
+| **[Nixtla (TimeGPT & Nixtla Cloud)](https://nixtla.io)** | Time-series AI platform offering TimeGPT foundation forecasting models and cloud-scale anomaly detection APIs alongside its open-source ecosystem. | **Enterprise Entry:** Starts around **$12,000/month** ($144,000/year) for commercial TimeGPT deployments. | **Free Trial / Academic Tier:** **30-day** sales-assisted trial with API call caps; Academic tier grants up to **10,000 free API calls/month** for 6 months. | **~$50M–$100M** est. valuation (~$22M–$28M funding, <$1M est. revenue) |
+| **[Anodot](https://anodot.com)** | AI-powered autonomous business monitoring and time-series anomaly detection platform for real-time revenue, cost, and telemetry alerting. | **Autonomous Monitoring:** Starts around **$2,000/month**; Cloud Cost/Umbrella starts at **$45,000/year** (+ $10k–$30k onboarding). | **Free Trial Only:** Sales-assisted **30–60 day** POC/pilot (or **$1 for 30 days** on AWS Marketplace; no permanent free tier). | **~$65M–$69M** funding (~$1.5M est. revenue; acquired by Glassbox) |
+| **[QuestDB Cloud](https://questdb.com)** | Managed high-throughput time-series database and analytics service featuring `ASOF JOIN`, `SAMPLE BY` downsampling, and sub-millisecond SQL queries for tick data. | **Enterprise / BYOC:** Custom enterprise quotes (self-serve Cloud discontinued; third-party managed QuestDB starts at **$15/month**). | **Free Trial Only:** **30-day** Enterprise evaluation trial for non-production testing (no permanent free SaaS tier; OSS is Apache 2.0). | **~$15M+** funding (~$1.5M–$3M est. ARR) |
 
 
 
@@ -106,25 +76,61 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+  Open-source observability and interactive time-series visualization platform supporting Prometheus, InfluxDB, TimescaleDB, ClickHouse, and alerting.
 
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+  Cloud-native systems monitoring and time-series database with a multi-dimensional data model, PromQL query language, and pull-based metrics collection.
 
-- **[Darts](https://github.com)**  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+  Column-oriented OLAP database management system capable of real-time analytical queries, time-series aggregations, and petabyte-scale compression.
 
-  User-friendly Python library for forecasting and anomaly detection on time series, unifying ARIMA, Prophet, LightGBM, and deep learning models under a scikit-learn-style API.
+- **[TimesFM](https://github.com/google-research/timesfm)** [![GitHub stars](https://img.shields.io/github/stars/google-research/timesfm?style=social&color=white)](https://github.com/google-research/timesfm/stargazers)  
+  Pretrained time-series foundation model developed by Google Research for zero-shot forecasting across diverse domains and horizons.
 
+- **[InfluxDB](https://github.com/influxdata/influxdb)** [![GitHub stars](https://img.shields.io/github/stars/influxdata/influxdb?style=social&color=white)](https://github.com/influxdata/influxdb/stargazers)  
+  Purpose-built open-source time-series database designed for high-write-throughput metrics, events, and real-time IoT/DevOps analytics.
 
+- **[Apache Flink](https://github.com/apache/flink)** [![GitHub stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
+  Distributed stream-processing and batch-processing framework for stateful computations, event-time windowing, and real-time time-series analytics.
 
-- **[sktime](https://github.com)**  
+- **[TimescaleDB](https://github.com/timescale/timescaledb)** [![GitHub stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
+  Open-source time-series SQL database built on PostgreSQL, featuring automatic time partitioning (hypertables), continuous aggregates, and compression.
 
+- **[Prophet](https://github.com/facebook/prophet)** [![GitHub stars](https://img.shields.io/github/stars/facebook/prophet?style=social&color=white)](https://github.com/facebook/prophet/stargazers)  
+  Forecasting procedure for Python and R that models nonlinear trends with yearly, weekly, and daily seasonality plus holiday effects.
+
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+  Fast, cost-effective, and scalable open-source time-series database and monitoring solution compatible with Prometheus and InfluxDB protocols.
+
+- **[QuestDB](https://github.com/questdb/questdb)** [![GitHub stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
+  High-performance open-source time-series database with SQL extensions (`ASOF JOIN`, `SAMPLE BY`) optimized for financial tick data and IoT telemetry.
+
+- **[sktime](https://github.com/sktime/sktime)** [![GitHub stars](https://img.shields.io/github/stars/sktime/sktime?style=social&color=white)](https://github.com/sktime/sktime/stargazers)  
   Unified open-source Python framework for machine learning with time series, covering forecasting, classification, clustering, anomaly detection, and transformations.
 
+- **[Darts](https://github.com/unit8co/darts)** [![GitHub stars](https://img.shields.io/github/stars/unit8co/darts?style=social&color=white)](https://github.com/unit8co/darts/stargazers)  
+  User-friendly Python library for forecasting and anomaly detection on time series, unifying ARIMA, Prophet, LightGBM, and deep learning models under a scikit-learn-style API.
 
-
-- **[tsfresh](https://github.com)**  
-
+- **[tsfresh](https://github.com/blue-yonder/tsfresh)** [![GitHub stars](https://img.shields.io/github/stars/blue-yonder/tsfresh?style=social&color=white)](https://github.com/blue-yonder/tsfresh/stargazers)  
   Automated time-series feature extraction library in Python that calculates hundreds of statistical, spectral, and temporal characteristics for ML pipelines.
+
+- **[RisingWave](https://github.com/risingwavelabs/risingwave)** [![GitHub stars](https://img.shields.io/github/stars/risingwavelabs/risingwave?style=social&color=white)](https://github.com/risingwavelabs/risingwave/stargazers)  
+  Distributed SQL streaming database for real-time event processing, incremental materialized views, and time-windowed analytics.
+
+- **[Apache IoTDB](https://github.com/apache/iotdb)** [![GitHub stars](https://img.shields.io/github/stars/apache/iotdb?style=social&color=white)](https://github.com/apache/iotdb/stargazers)  
+  Integrated data management engine designed for Internet of Things (IoT) time-series data collection, storage, and edge-to-cloud analytics.
+
+- **[Chronos](https://github.com/amazon-science/chronos-forecasting)** [![GitHub stars](https://img.shields.io/github/stars/amazon-science/chronos-forecasting?style=social&color=white)](https://github.com/amazon-science/chronos-forecasting/stargazers)  
+  Pretrained probabilistic time-series forecasting models from Amazon Science based on language model architectures.
+
+- **[StatsForecast](https://github.com/Nixtla/statsforecast)** [![GitHub stars](https://img.shields.io/github/stars/Nixtla/statsforecast?style=social&color=white)](https://github.com/Nixtla/statsforecast/stargazers)  
+  Lightning-fast statistical and econometric forecasting library (AutoARIMA, AutoETS, AutoTheta) in Python compiled with Numba.
+
+- **[NeuralForecast](https://github.com/Nixtla/neuralforecast)** [![GitHub stars](https://img.shields.io/github/stars/Nixtla/neuralforecast?style=social&color=white)](https://github.com/Nixtla/neuralforecast/stargazers)  
+  Scalable and user-friendly neural forecasting library offering N-BEATS, N-HiTS, TFT, PatchTST, and TimeLLM implementations.
 
 
 
@@ -250,7 +256,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -268,8 +274,18 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
-
-
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Time-Series-Data-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Time-Series-Data-Analytics&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome-Time-Series-Data-Analytics**! If you find this list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**
